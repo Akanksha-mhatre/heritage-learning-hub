@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #faf9f5;
+  color: #26362e;
+  font-family: 'DM Sans', sans-serif;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible {
+  outline: 2px solid #a45c3e;
+  outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
+}
