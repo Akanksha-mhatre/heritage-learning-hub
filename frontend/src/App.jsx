@@ -430,17 +430,16 @@ async function submit(e) {
   try {
     const endpoint = mode === "Register" ? "register" : "login";
 
-    const response = await fetch(
-      `http://localhost:5000/api/auth/${endpoint}`,
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify(payload)
-      }
-    );
-
+   const response = await fetch(
+  `https://heritage-learning-hub-api-uo3s.onrender.com/api/auth/${endpoint}`,
+  {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(payload)
+  }
+);
     const data = await response.json();
 
     if (!response.ok) {
